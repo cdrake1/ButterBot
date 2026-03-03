@@ -1,0 +1,17 @@
+Create the butter robot from Rick and Morty:```
+      .-""""-.
+     / -   -  \
+    |  .-. .- |
+    |  \o| |o (
+    \     ^    \
+     '.  )--'  /
+       '-...-'
+```
+
+- Zumo 2040 (C)
+- Some type of arms - servo arms? (Rust)
+- Camera for vision (Pi Camera?) (Python)
+- Raspberry Pi for processing/board (Python/Nix)
+- Voice module? (language?)
+
+- Python/C/Rust/Nix
